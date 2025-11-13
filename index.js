@@ -31,6 +31,8 @@ toggleThemeBtn.addEventListener('click', () => {
     localStorage.setItem('theme', isLight ? 'light' : 'dark');
 });
 
+lengthRange.textContent = lengthInput.value;
+
 lengthInput.addEventListener("input", () => {
     lengthRange.textContent = lengthInput.value
 })
