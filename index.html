@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css" />
+        <title>Generador de Contraseñas</title>
+    </head>
+    <body>
+        <button id="toggle-theme"></button>
+        <div class="password-generator">
+            <h1>Generador de Contraseñas</h1>
+            <div class="generated-password">
+                <input type="text" id="password-output" readonly />
+                <button id="copy-btn">Copiar</button>
+            </div>
+            <div class="strength-meter">
+                <div class="strength-bar"></div>
+            </div>
+            <p id="strength-text">Fortaleza: <span>—</span></p>
+
+            <form id="generator-form">
+                <div class="controls">
+                    <label for="length"
+                        >Longitud: <span id="password-length">—</span></label
+                    >
+                    <input type="range" id="length" min="6" max="32" />
+                </div>
+                <div class="controls">
+                    <label
+                        ><input
+                            type="checkbox"
+                            id="uppercase"
+                            checked
+                        />Mayúsculas</label
+                    >
+                </div>
+                <div class="controls">
+                    <label
+                        ><input
+                            type="checkbox"
+                            id="lowercase"
+                            checked
+                        />Minúsculas</label
+                    >
+                </div>
+                <div class="controls">
+                    <label
+                        ><input
+                            type="checkbox"
+                            id="numbers"
+                            checked
+                        />Números</label
+                    >
+                </div>
+                <div class="controls">
+                    <label
+                        ><input type="checkbox" id="symbols" />Símbolos</label
+                    >
+                </div>
+                <button id="generate-btn">Generar</button>
+            </form>
+        </div>
+
+        <script src="index.js" defer></script>
+    </body>
+</html>
